@@ -15,9 +15,9 @@
 | Project | Tech | What it does |
 |---|---|---|
 | [**SceneGuard**](https://github.com/harsh000h/SceneGuard) | Python | Skips or blurs adult scenes in films & OTT for Indian families — never touches violence or language |
-| [**Downloads Sorter**](https://github.com/harsh000h/downloads-sorter) | Windows Batch | Organizes downloaded files by extension, with previews and custom categories |
+| [**Downloads Sorter**](https://github.com/harsh000h/downloads-sorter) | Windows Batch · PowerShell | Organizes files by extension with preview, undo and custom categories |
 | [**Universal TV Remote**](https://github.com/harsh000h/Universal-TV-Remote) | Android · Kotlin | TV remote with Bluetooth HID and infrared modes |
-| [**English-Speaking**](https://github.com/harsh000h/English-Speaking) | Web App | Free, open-source English speaking practice |
+| [**English-Speaking**](https://github.com/harsh000h/English-Speaking) | Web App | [Try the free English speaking demo](https://harsh000h.github.io/English-Speaking/) |
 
 ## 🛠️ Tech Stack
 
@@ -50,3 +50,4 @@
 📍 *India*
 
 </div>
+
