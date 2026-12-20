@@ -14,7 +14,6 @@
 
 | Project | Tech | What it does |
 |---|---|---|
-| [**Universal Downloader**](https://github.com/harsh000h/universal-downloader) | Node.js · Express · SQLite | Self-hosted web app to download videos, audio & images from direct URLs — no accounts, no tracking, Archive.org & Wikimedia Commons support |
 | [**SceneGuard**](https://github.com/harsh000h/SceneGuard) | Python | Skips or blurs adult scenes in films & OTT for Indian families — never touches violence or language |
 | [**Downloads Sorter**](https://github.com/harsh000h/downloads-sorter) | Windows Batch | Organizes downloaded files by extension, with previews and custom categories |
 | [**Universal TV Remote**](https://github.com/harsh000h/Universal-TV-Remote) | Android · Kotlin | TV remote with Bluetooth HID and infrared modes |
